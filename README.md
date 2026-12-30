@@ -31,7 +31,7 @@ machine learning, and scientific computing.
 
 ## Resume
 
-[View My Resume (PDF)](./Jashvin%20Reddy%20Gundala%20Resume.pdf)
+[View My Resume (PDF)]([./Jashvin%20Reddy%20Gundala%20Resume.pdf](https://github.com/Jashvin0805/Jashvin0805/blob/main/Jashvin%20Reddy%20Gundala%20Resume.pdf))
 
 ## Contact
 
