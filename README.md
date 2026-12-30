@@ -1,16 +1,34 @@
-## Hi there 👋
+# Hello, I am Jashvin Reddy Gundala
 
-<!--
-**Jashvin0805/Jashvin0805** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a Computer Science + Astronomy student at the University
+of Illinois Urbana-Champaign, minoring in Statistics.
 
-Here are some ideas to get you started:
+My interests include software engineering, data science,
+machine learning, and scientific computing.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Selected Projects
+
+| Project | Description |
+|---|---|
+| [Earthquake Explorer](https://github.com/Jashvin0805/earthquake-app) | Interactive dashboard for analyzing worldwide earthquake activity using USGS data. |
+| [Keystone](https://github.com/shaanompatel/Keystone) | Group project focused on identifying musical chords from audio using machine learning. |
+| [Baseball App](https://github.com/Jashvin0805/baseball-app) | Interactive dashboard for analyzing MLB batting statistics from 2008 to 2024. |
+| [Wild FireFly](https://github.com/Aidan-Arakkal/CS-409-Wild-FireFly) | Collaborative wildlife sightings web application. |
+
+## Coursework Projects
+
+| Project | Description |
+|---|---|
+| [NASA Exoplanet Directory](https://github.com/Jashvin0805/mp2) | CS 409 programming assignment using React and TypeScript to explore NASA exoplanet data. |
+| [Task Management API](https://github.com/Jashvin0805/mp3) | CS 409 programming assignment involving REST API development using Node.js, Express, and MongoDB. |
+
+## Technical Skills
+
+- **Languages:** Python, C++, Java, SQL, JavaScript, TypeScript, R
+- **Software Development:** Flask, React, Node.js, Express, REST APIs
+- **Data Science:** pandas, NumPy, scikit-learn, PyTorch, R Shiny
+- **Databases and Cloud:** MySQL, MongoDB, Google Cloud Platform
+
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/jashvin-reddy-gundala-32a93839b/)
