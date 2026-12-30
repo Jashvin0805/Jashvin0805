@@ -29,6 +29,10 @@ machine learning, and scientific computing.
 - **Data Science:** pandas, NumPy, scikit-learn, PyTorch, R Shiny
 - **Databases and Cloud:** MySQL, MongoDB, Google Cloud Platform
 
+## Resume
+
+[View My Resume (PDF)](./Jashvin%20Reddy%20Gundala%20Resume.pdf)
+
 ## Contact
 
 [LinkedIn](https://www.linkedin.com/in/jashvin-reddy-gundala-32a93839b/)
